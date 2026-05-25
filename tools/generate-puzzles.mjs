@@ -12,10 +12,25 @@ const countries = [
   country('id', 'country:indonesia', 'Indonesia', ['ID', 'IDN', 'Indonesian flag'], 'ID', 'IDN', 'Asia', ['red', 'white'], false, 'horizontal', '2:3', ['horizontal bicolor'], ['red-white']),
   country('kr', 'country:south-korea', 'South Korea', ['Republic of Korea', 'Korea', 'KR', 'KOR', 'ROK'], 'KR', 'KOR', 'Asia', ['white', 'red', 'blue', 'black'], true, 'none', '2:3', ['central emblem', 'corner marks'], ['central-emblem']),
   country('br', 'country:brazil', 'Brazil', ['Brasil', 'BR', 'BRA', 'Brazilian flag'], 'BR', 'BRA', 'South America', ['green', 'yellow', 'blue', 'white'], true, 'none', '7:10', ['diamond', 'central disc'], ['central-emblem']),
-  country('pw', 'country:palau', 'Palau', ['PW', 'PLW', 'Palauan flag'], 'PW', 'PLW', 'Oceania', ['blue', 'yellow'], true, 'none', '5:8', ['central disc'], ['central-disc']),
+  country('pw', 'country:palau', 'Palau', ['PW', 'PLW', 'Palauan flag'], 'PW', 'PLW', 'Oceania', ['blue', 'yellow'], true, 'none', '5:8', ['central disc'], ['central-disc', 'blue-yellow']),
   country('fr', 'country:france', 'France', ['FR', 'FRA', 'French Republic', 'French flag'], 'FR', 'FRA', 'Europe', ['blue', 'white', 'red'], false, 'vertical', '2:3', ['vertical tricolor'], ['tricolor']),
   country('de', 'country:germany', 'Germany', ['Deutschland', 'DE', 'DEU', 'German flag'], 'DE', 'DEU', 'Europe', ['black', 'red', 'yellow'], false, 'horizontal', '3:5', ['horizontal tricolor'], ['tricolor']),
   country('us', 'country:united-states', 'United States', ['United States of America', 'USA', 'US', 'America', 'U.S.', 'U.S.A.'], 'US', 'USA', 'North America', ['red', 'white', 'blue'], true, 'horizontal', '10:19', ['horizontal stripes', 'canton', 'stars'], ['red-white-blue', 'red-white', 'canton']),
+  country('gb', 'country:united-kingdom', 'United Kingdom', ['UK', 'GB', 'GBR', 'Great Britain', 'Britain', 'Union Jack'], 'GB', 'GBR', 'Europe', ['blue', 'white', 'red'], false, 'cross', '1:2', ['crosses', 'diagonal cross'], ['red-white-blue', 'cross', 'canton']),
+  country('it', 'country:italy', 'Italy', ['Italia', 'IT', 'ITA', 'Italian flag'], 'IT', 'ITA', 'Europe', ['green', 'white', 'red'], false, 'vertical', '2:3', ['vertical tricolor'], ['tricolor']),
+  country('es', 'country:spain', 'Spain', ['Espana', 'España', 'ES', 'ESP', 'Spanish flag'], 'ES', 'ESP', 'Europe', ['red', 'yellow'], true, 'horizontal', '2:3', ['horizontal triband', 'coat of arms'], ['red-yellow', 'horizontal-triband']),
+  country('mx', 'country:mexico', 'Mexico', ['México', 'MX', 'MEX', 'Mexican flag'], 'MX', 'MEX', 'North America', ['green', 'white', 'red'], true, 'vertical', '4:7', ['vertical tricolor', 'central emblem'], ['tricolor', 'central-emblem']),
+  country('in', 'country:india', 'India', ['Bharat', 'IN', 'IND', 'Indian flag'], 'IN', 'IND', 'Asia', ['orange', 'white', 'green', 'blue'], true, 'horizontal', '2:3', ['horizontal tricolor', 'central wheel'], ['horizontal-tricolor', 'central-emblem']),
+  country('cn', 'country:china', 'China', ['People\'s Republic of China', 'PRC', 'CN', 'CHN', 'Chinese flag'], 'CN', 'CHN', 'Asia', ['red', 'yellow'], true, 'none', '2:3', ['stars', 'canton'], ['red-yellow', 'stars']),
+  country('au', 'country:australia', 'Australia', ['AU', 'AUS', 'Australian flag'], 'AU', 'AUS', 'Oceania', ['blue', 'white', 'red'], true, 'canton', '1:2', ['canton', 'stars'], ['red-white-blue', 'canton', 'stars']),
+  country('za', 'country:south-africa', 'South Africa', ['RSA', 'ZA', 'ZAF', 'South African flag'], 'ZA', 'ZAF', 'Africa', ['green', 'yellow', 'black', 'white', 'red', 'blue'], false, 'none', '2:3', ['y-shape', 'multicolor'], ['multicolor', 'red-white-blue']),
+  country('ng', 'country:nigeria', 'Nigeria', ['NG', 'NGA', 'Nigerian flag'], 'NG', 'NGA', 'Africa', ['green', 'white'], false, 'vertical', '1:2', ['vertical triband'], ['green-white', 'vertical-triband', 'tricolor']),
+  country('se', 'country:sweden', 'Sweden', ['Sverige', 'SE', 'SWE', 'Swedish flag'], 'SE', 'SWE', 'Europe', ['blue', 'yellow'], false, 'cross', '5:8', ['nordic cross'], ['blue-yellow', 'cross', 'nordic-cross']),
+  country('no', 'country:norway', 'Norway', ['Norge', 'NO', 'NOR', 'Norwegian flag'], 'NO', 'NOR', 'Europe', ['red', 'white', 'blue'], false, 'cross', '8:11', ['nordic cross'], ['red-white-blue', 'cross', 'nordic-cross']),
+  country('ch', 'country:switzerland', 'Switzerland', ['Swiss Confederation', 'CH', 'CHE', 'Swiss flag'], 'CH', 'CHE', 'Europe', ['red', 'white'], false, 'cross', '1:1', ['centered cross'], ['red-white', 'cross']),
+  country('tr', 'country:turkey', 'Turkey', ['Türkiye', 'Turkiye', 'TR', 'TUR', 'Turkish flag'], 'TR', 'TUR', 'Asia', ['red', 'white'], true, 'none', '2:3', ['crescent', 'star'], ['red-white', 'stars']),
+  country('ar', 'country:argentina', 'Argentina', ['AR', 'ARG', 'Argentine flag'], 'AR', 'ARG', 'South America', ['blue', 'white', 'yellow'], true, 'horizontal', '5:8', ['horizontal triband', 'central sun'], ['horizontal-triband', 'central-emblem']),
+  country('ke', 'country:kenya', 'Kenya', ['KE', 'KEN', 'Kenyan flag'], 'KE', 'KEN', 'Africa', ['black', 'red', 'green', 'white'], true, 'horizontal', '2:3', ['horizontal tricolor', 'central shield'], ['horizontal-tricolor', 'central-emblem']),
 ];
 
 const fixtureIndices = new Set([431, 748]);
@@ -76,6 +91,7 @@ function country(slug, entityId, canonicalName, aliases, iso2, iso3, continent, 
     iso3,
     continent,
     clues: { dominantColors, hasEmblem, stripeOrientation, aspectRatio, continent, designFeatures, similarityGroups },
+    palette: paletteFor(slug),
   };
 }
 
@@ -113,13 +129,22 @@ function svgFor(item, stage) {
 }
 
 function paletteSvg(item) {
-  const colors = item.clues.dominantColors.map(colorValue);
-  const stripeWidth = 300 / colors.length;
-  return colors.map((color, index) => `<rect x="${index * stripeWidth}" y="0" width="${stripeWidth + 1}" height="200" fill="${color}" opacity="0.68"/>`).join('\n  ');
+  const colors = item.palette;
+  const swatchSize = Math.min(54, Math.max(34, 220 / colors.length));
+  const gap = 12;
+  const totalWidth = colors.length * swatchSize + (colors.length - 1) * gap;
+  const startX = (300 - totalWidth) / 2;
+  const y = (200 - swatchSize) / 2;
+  const swatches = colors.map((color, index) => {
+    const x = startX + index * (swatchSize + gap);
+    return `<rect x="${x.toFixed(2)}" y="${y.toFixed(2)}" width="${swatchSize.toFixed(2)}" height="${swatchSize.toFixed(2)}" rx="8" fill="${color}"/>`;
+  }).join('\n  ');
+  return `<rect x="18" y="18" width="264" height="164" rx="16" fill="#ffffff" stroke="#d7dde0" stroke-width="2"/>
+  ${swatches}`;
 }
 
 function pixelSvg(item) {
-  const colors = item.clues.dominantColors.map(colorValue);
+  const colors = item.palette;
   const cells = [];
   for (let y = 0; y < 5; y += 1) {
     for (let x = 0; x < 8; x += 1) {
@@ -170,6 +195,36 @@ function fullFlagSvg(item) {
       return `<rect width="300" height="66.7" fill="#000000"/><rect y="66.7" width="300" height="66.7" fill="#dd0000"/><rect y="133.4" width="300" height="66.6" fill="#ffce00"/>`;
     case 'us':
       return `${Array.from({ length: 13 }, (_, index) => `<rect y="${index * (200 / 13)}" width="300" height="${200 / 13 + 0.4}" fill="${index % 2 === 0 ? '#b22234' : '#ffffff'}"/>`).join('')}<rect width="120" height="107.7" fill="#3c3b6e"/>${Array.from({ length: 20 }, (_, index) => `<circle cx="${14 + (index % 5) * 21}" cy="${14 + Math.floor(index / 5) * 22}" r="3" fill="#ffffff"/>`).join('')}`;
+    case 'gb':
+      return `<rect width="300" height="200" fill="#012169"/><path d="M0 0 L300 200 M300 0 L0 200" stroke="#ffffff" stroke-width="42"/><path d="M0 0 L300 200 M300 0 L0 200" stroke="#c8102e" stroke-width="22"/><path d="M150 0 V200 M0 100 H300" stroke="#ffffff" stroke-width="66"/><path d="M150 0 V200 M0 100 H300" stroke="#c8102e" stroke-width="38"/>`;
+    case 'it':
+      return `<rect width="100" height="200" fill="#009246"/><rect x="100" width="100" height="200" fill="#ffffff"/><rect x="200" width="100" height="200" fill="#ce2b37"/>`;
+    case 'es':
+      return `<rect width="300" height="200" fill="#aa151b"/><rect y="50" width="300" height="100" fill="#f1bf00"/><circle cx="84" cy="100" r="22" fill="#aa151b" opacity="0.72"/>`;
+    case 'mx':
+      return `<rect width="100" height="200" fill="#006847"/><rect x="100" width="100" height="200" fill="#ffffff"/><rect x="200" width="100" height="200" fill="#ce1126"/><circle cx="150" cy="100" r="24" fill="#8c6239" opacity="0.75"/><path d="M132 112 C146 92 162 92 174 112" fill="none" stroke="#006847" stroke-width="7"/>`;
+    case 'in':
+      return `<rect width="300" height="66.67" fill="#ff9933"/><rect y="66.67" width="300" height="66.67" fill="#ffffff"/><rect y="133.34" width="300" height="66.66" fill="#138808"/><circle cx="150" cy="100" r="22" fill="none" stroke="#000080" stroke-width="4"/><g stroke="#000080" stroke-width="2">${Array.from({ length: 12 }, (_, index) => `<path d="M150 100 L${150 + 22 * Math.cos((index * Math.PI) / 6)} ${100 + 22 * Math.sin((index * Math.PI) / 6)}"/>`).join('')}</g>`;
+    case 'cn':
+      return `<rect width="300" height="200" fill="#de2910"/><path d="M48 32 L56 56 L82 56 L61 72 L69 96 L48 82 L27 96 L35 72 L14 56 L40 56 Z" fill="#ffde00"/><g fill="#ffde00"><circle cx="104" cy="34" r="8"/><circle cx="124" cy="58" r="8"/><circle cx="124" cy="92" r="8"/><circle cx="104" cy="116" r="8"/></g>`;
+    case 'au':
+      return `<rect width="300" height="200" fill="#00008b"/><g transform="scale(.48)">${fullFlagSvg({ slug: 'gb' })}</g><g fill="#ffffff"><circle cx="218" cy="52" r="8"/><circle cx="246" cy="94" r="7"/><circle cx="205" cy="128" r="9"/><circle cx="260" cy="150" r="7"/><circle cx="154" cy="154" r="12"/></g>`;
+    case 'za':
+      return `<rect width="300" height="200" fill="#de3831"/><rect y="100" width="300" height="100" fill="#002395"/><path d="M0 0 L142 100 L0 200 Z" fill="#000000"/><path d="M0 0 L158 100 L0 200" fill="none" stroke="#ffb81c" stroke-width="56"/><path d="M0 0 L158 100 L0 200" fill="none" stroke="#007a4d" stroke-width="36"/><path d="M0 0 L300 0 M0 200 L300 200" stroke="#ffffff" stroke-width="0"/><path d="M82 74 H300 V126 H82" fill="none" stroke="#ffffff" stroke-width="34"/><path d="M88 84 H300 V116 H88" fill="none" stroke="#007a4d" stroke-width="18"/>`;
+    case 'ng':
+      return `<rect width="100" height="200" fill="#008751"/><rect x="100" width="100" height="200" fill="#ffffff"/><rect x="200" width="100" height="200" fill="#008751"/>`;
+    case 'se':
+      return `<rect width="300" height="200" fill="#006aa7"/><rect x="86" width="32" height="200" fill="#fecc00"/><rect y="84" width="300" height="32" fill="#fecc00"/>`;
+    case 'no':
+      return `<rect width="300" height="200" fill="#ba0c2f"/><rect x="86" width="48" height="200" fill="#ffffff"/><rect y="76" width="300" height="48" fill="#ffffff"/><rect x="98" width="24" height="200" fill="#00205b"/><rect y="88" width="300" height="24" fill="#00205b"/>`;
+    case 'ch':
+      return `<rect width="300" height="200" fill="#ff0000"/><rect x="132" y="45" width="36" height="110" fill="#ffffff"/><rect x="95" y="82" width="110" height="36" fill="#ffffff"/>`;
+    case 'tr':
+      return `<rect width="300" height="200" fill="#e30a17"/><circle cx="124" cy="100" r="48" fill="#ffffff"/><circle cx="140" cy="100" r="38" fill="#e30a17"/><path d="M190 76 L198 96 L220 96 L202 108 L210 130 L190 116 L170 130 L178 108 L160 96 L182 96 Z" fill="#ffffff"/>`;
+    case 'ar':
+      return `<rect width="300" height="66.67" fill="#75aadb"/><rect y="66.67" width="300" height="66.67" fill="#ffffff"/><rect y="133.34" width="300" height="66.66" fill="#75aadb"/><circle cx="150" cy="100" r="18" fill="#f6b40e"/>`;
+    case 'ke':
+      return `<rect width="300" height="200" fill="#006600"/><rect width="300" height="62" fill="#000000"/><rect y="69" width="300" height="62" fill="#bb0000"/><rect y="62" width="300" height="7" fill="#ffffff"/><rect y="131" width="300" height="7" fill="#ffffff"/><ellipse cx="150" cy="100" rx="24" ry="44" fill="#bb0000" stroke="#ffffff" stroke-width="6"/><path d="M150 58 V142" stroke="#000000" stroke-width="5"/>`;
     default:
       return paletteSvg(item);
   }
@@ -193,7 +248,38 @@ function colorValue(name) {
     red: '#c73535',
     white: '#ffffff',
     yellow: '#f0c84b',
+    orange: '#ff9933',
   }[name] ?? '#999999';
+}
+
+function paletteFor(slug) {
+  return {
+    jp: ['#ffffff', '#bc002d'],
+    ca: ['#d52b1e', '#ffffff'],
+    bd: ['#006a4e', '#f42a41'],
+    id: ['#ff0000', '#ffffff'],
+    kr: ['#ffffff', '#cd2e3a', '#0047a0', '#111111'],
+    br: ['#009b3a', '#ffdf00', '#002776', '#ffffff'],
+    pw: ['#4aadd6', '#ffde00'],
+    fr: ['#0055a4', '#ffffff', '#ef4135'],
+    de: ['#000000', '#dd0000', '#ffce00'],
+    us: ['#b22234', '#ffffff', '#3c3b6e'],
+    gb: ['#012169', '#ffffff', '#c8102e'],
+    it: ['#009246', '#ffffff', '#ce2b37'],
+    es: ['#aa151b', '#f1bf00'],
+    mx: ['#006847', '#ffffff', '#ce1126'],
+    in: ['#ff9933', '#ffffff', '#138808', '#000080'],
+    cn: ['#de2910', '#ffde00'],
+    au: ['#00008b', '#ffffff', '#ff0000'],
+    za: ['#007a4d', '#ffb81c', '#000000', '#ffffff', '#de3831', '#002395'],
+    ng: ['#008751', '#ffffff'],
+    se: ['#006aa7', '#fecc00'],
+    no: ['#ba0c2f', '#ffffff', '#00205b'],
+    ch: ['#ff0000', '#ffffff'],
+    tr: ['#e30a17', '#ffffff'],
+    ar: ['#75aadb', '#ffffff', '#f6b40e'],
+    ke: ['#000000', '#bb0000', '#006600', '#ffffff'],
+  }[slug] ?? ['#999999'];
 }
 
 function hash(value) {

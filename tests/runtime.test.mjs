@@ -82,6 +82,10 @@ test('submitGuess returns stable feedback keys for wrong valid guesses', async (
     'aspectRatio',
     'similar',
   ]);
+  assert.equal(result.evaluation.feedback.find((item) => item.key === 'dominantColors')?.value, true);
+
+  const partial = await runtime.submitGuess({ puzzle: fixture, state, input: { kind: 'text', value: 'United States' } });
+  assert.equal(partial.evaluation.feedback.find((item) => item.key === 'dominantColors')?.value, false);
 });
 
 test('aliases win and share text excludes the answer', async () => {

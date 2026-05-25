@@ -28,6 +28,21 @@
     'France',
     'Germany',
     'United States',
+    'United Kingdom',
+    'Italy',
+    'Spain',
+    'Mexico',
+    'India',
+    'China',
+    'Australia',
+    'South Africa',
+    'Nigeria',
+    'Sweden',
+    'Norway',
+    'Switzerland',
+    'Turkey',
+    'Argentina',
+    'Kenya',
   ];
 
   $: extension = puzzle?.extension ?? {};
