@@ -130,17 +130,25 @@ function svgFor(item, stage) {
 
 function paletteSvg(item) {
   const colors = item.palette;
-  const swatchSize = Math.min(54, Math.max(34, 220 / colors.length));
-  const gap = 12;
+  const panel = { x: 18, y: 18, width: 264, height: 164, radius: 16 };
+  const innerPadding = 20;
+  const gap = colors.length >= 5 ? 10 : 14;
+  const availableWidth = panel.width - innerPadding * 2;
+  const swatchSize = Math.min(54, Math.max(24, (availableWidth - (colors.length - 1) * gap) / colors.length));
   const totalWidth = colors.length * swatchSize + (colors.length - 1) * gap;
-  const startX = (300 - totalWidth) / 2;
-  const y = (200 - swatchSize) / 2;
+  const startX = panel.x + (panel.width - totalWidth) / 2;
+  const y = panel.y + (panel.height - swatchSize) / 2;
   const swatches = colors.map((color, index) => {
     const x = startX + index * (swatchSize + gap);
-    return `<rect x="${x.toFixed(2)}" y="${y.toFixed(2)}" width="${swatchSize.toFixed(2)}" height="${swatchSize.toFixed(2)}" rx="8" fill="${color}"/>`;
+    return `<rect class="palette-swatch" x="${x.toFixed(2)}" y="${y.toFixed(2)}" width="${swatchSize.toFixed(2)}" height="${swatchSize.toFixed(2)}" rx="8" fill="${color}" stroke="#263238" stroke-width="1.5" stroke-opacity="${isWhite(color) ? '0.34' : '0.18'}" filter="url(#swatchShadow)"/>`;
   }).join('\n  ');
-  return `<rect x="18" y="18" width="264" height="164" rx="16" fill="#ffffff" stroke="#d7dde0" stroke-width="2"/>
+  return `<defs><filter id="swatchShadow" x="-18%" y="-18%" width="136%" height="136%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#263238" flood-opacity="0.24"/></filter></defs>
+  <rect x="${panel.x}" y="${panel.y}" width="${panel.width}" height="${panel.height}" rx="${panel.radius}" fill="#ffffff" stroke="#d7dde0" stroke-width="2"/>
   ${swatches}`;
+}
+
+function isWhite(color) {
+  return color.toLowerCase() === '#ffffff' || color.toLowerCase() === '#fff';
 }
 
 function pixelSvg(item) {
